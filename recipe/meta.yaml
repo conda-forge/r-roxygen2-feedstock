@@ -1,4 +1,4 @@
-{% set version = "8.1.0" %} 
+{% set version = "8.1.2" %} 
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/roxygen2_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/roxygen2/roxygen2_{{ version }}.tar.gz
-  sha256: 6ee35d555ba8cfdbb0ab9c419e4f4af03e6a7acd8a0eaa77bc31fd50941fb691
+  sha256: bb14988abbeb2732fa2f36ee70088ad38ea9fe3e2e0ebe5cf7cc14d598a55e42
 
 build:
   number: 0
